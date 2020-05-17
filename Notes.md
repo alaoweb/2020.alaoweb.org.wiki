@@ -1,0 +1,4 @@
+- [poster Session Example](https://acrl.ala.org/DLS/2020-virtual-poster-session/lets-tell-a-story/)
+- [Disqus Pricing](https://disqus.com/pricing/)
+- [Disqus Integration](https://desiredpersona.com/disqus-comments-jekyll/)
+- [Liquid Templating Engine](https://shopify.github.io/liquid/)
