@@ -5,3 +5,4 @@
 ## CHEATSHEETS
 A short list of quality ready-reference tips, tricks, and solutions 
 - [Liquid Templates](https://www.shopify.com/partners/shopify-cheat-sheet)
+- [Sass](https://sass-lang.com/guide)
