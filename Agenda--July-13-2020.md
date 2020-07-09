@@ -1,5 +1,5 @@
 ## Review Open Issues
-- [ ] Update the team on your progress of any open issues
+- [ ] Update the team on your progress of any [open issues](https://github.com/alaoweb/2020.alaoweb.org/issues)
 
 ## Discussion Topics
 - [ ] Hover border color setting on the schedule grid
