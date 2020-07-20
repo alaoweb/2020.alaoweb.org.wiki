@@ -15,4 +15,6 @@ YouTube uploads take a LONG time. We’ll need to settle on which YouTube accoun
 - how to get the videos to us
 - Who uploads the videos
 - Batch scripts
+
+### Posters: CSV to YML tooling
 - Do we need two fresh 'conference' @alaoweb.org accounts for Zoom licenses, hosting videos, etc.
