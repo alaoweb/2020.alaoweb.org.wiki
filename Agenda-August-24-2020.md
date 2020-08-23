@@ -4,7 +4,10 @@
 
 ## Updates to Open Issues
 - [ ] [need Dress for Success charity/promotion page](https://github.com/alaoweb/2020.alaoweb.org/issues/154)
+<img src="https://user-images.githubusercontent.com/10561752/90986974-28efb380-e555-11ea-9faa-a641ffedc298.png" width="600" height="600" />
+
 - [ ] [Main Poster Navigation is Cumbersome](https://github.com/alaoweb/2020.alaoweb.org/issues/64)
+  - How do we want this to look?
 
 
 ## Discussion Topics
