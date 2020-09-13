@@ -1,6 +1,6 @@
 ## General Updates
 - Zoom Licenses (2 host licenses, 2 large meeting add-ons)
-- 2021 Tags
+- 2021 Tags (critical only)
 
 ## Updates to Open Issues
 - [ ] [Main Poster Navigation is Cumbersome](https://github.com/alaoweb/2020.alaoweb.org/issues/64)
