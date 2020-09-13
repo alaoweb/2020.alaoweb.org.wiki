@@ -1,5 +1,5 @@
 ## General Updates
-- Transitioning to 2021 CPC
+- 2021 Tags
 
 ## Updates to Open Issues
 - [ ] [Main Poster Navigation is Cumbersome](https://github.com/alaoweb/2020.alaoweb.org/issues/64)
@@ -14,3 +14,6 @@
 ## Discussion Topics
 - Add session survey to YouTube videos?
 - Managing Live Awards
+
+## General Updates
+- Transitioning to 2021 CPC
