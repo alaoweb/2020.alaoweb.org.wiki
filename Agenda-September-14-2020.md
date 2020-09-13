@@ -1,4 +1,5 @@
 ## General Updates
+- Zoom Licenses (2 host licenses, 2 large meeting add-ons)
 - 2021 Tags
 
 ## Updates to Open Issues
