@@ -12,10 +12,17 @@
     - [ ] Assign
       - [ ] Access to Netlify
 - [ ] [Schedule Zoom Meetings for Conference Schedule Grid](https://github.com/alaoweb/2020.alaoweb.org/issues/174)
-    - Assign and Access to new Zoom account
-    - Checklist for Zoom meeting setup (live, q&a, social, awards, etc...)
-    - Mapping to conf session to Zoom meeting ID
+    - [ ] Assign
+    - [ ] Access to new Zoom account
+    - [ ] Checklist for Zoom meeting setup
+      - Type: Live Session, Q&A, Social, Awards
+        - Define configuration settings by type?
+    - [ ] Mapping: Zoom Meeting ID (license) => Conference Session
+      - Keynotes & Live - Use Host/Alt-Host Model
+      - Pre-recorded, IG, & Social - Single Host per Event
 - [ ] Update `_data/sessions.yml` with Zoom Q&A time and meeting IDs
+  - [ ] Create Issue
+  - [ ] Assign
 
 ## Discussion Topics
 - Managing Live Awards and [Awards Page](https://github.com/alaoweb/2020.alaoweb.org/issues/112)
