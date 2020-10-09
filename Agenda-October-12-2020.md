@@ -1,0 +1,11 @@
+## General Updates
+- [Add Presenter Videos to Site](https://github.com/alaoweb/2020.alaoweb.org/issues/254)
+  - Ryan Scott
+
+## Conference Preparations
+- [ ] Check video captions
+
+## Post-Conference Tasks
+- [ ] [Download Keynote Sessions from Zoom Cloud](https://github.com/alaoweb/2020.alaoweb.org/issues/257)
+- [ ] [Decommission 2020 Conference Zoom Subscription](https://github.com/alaoweb/2020.alaoweb.org/issues/258)
+- [ ] [Establish 2021.alaoweb.org Repository](https://github.com/alaoweb/2020.alaoweb.org/issues/259)
