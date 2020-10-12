@@ -1,7 +1,7 @@
 ## General Updates
 - [Add Presenter Videos to Site](https://github.com/alaoweb/2020.alaoweb.org/issues/254)
   - Ryan Scott
-- [Add Videos to Posters]()
+- Add Videos to Posters
   - Derek Zoladz
 
 ## Conference Preparations
