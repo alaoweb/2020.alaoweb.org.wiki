@@ -18,5 +18,5 @@
 - [ ] [Convert navigation to Bootstrap](https://github.com/alaoweb/2020.alaoweb.org/issues/235)
 - [ ] [People's Choice](https://github.com/alaoweb/2020.alaoweb.org/issues/41)
 - [ ] [Accessibility Improvements](https://github.com/alaoweb/2020.alaoweb.org/issues/15)
-- What would this CPC like to see, as far as enhancements to the site, or simplification for intuitiveness?
+- [ ] What would this CPC like to see, as far as enhancements to the site, or simplification for intuitiveness?
  
