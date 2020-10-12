@@ -6,7 +6,8 @@
 
 ## Conference Preparations
 - [ ] Check video captions
-- [ ] [Awards Branch?](https://github.com/alaoweb/2020.alaoweb.org/issues/255) 
+- [ ] [Awards Branch?](https://github.com/alaoweb/2020.alaoweb.org/issues/255)
+- [ ] [Opening Conference Website](https://github.com/alaoweb/2020.alaoweb.org/issues/204)
 
 ## Post-Conference Tasks
 - [ ] [Download Keynote Sessions from Zoom Cloud](https://github.com/alaoweb/2020.alaoweb.org/issues/257)
