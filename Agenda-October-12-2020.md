@@ -13,3 +13,8 @@
 - [ ] [Download Keynote Sessions from Zoom Cloud](https://github.com/alaoweb/2020.alaoweb.org/issues/257)
 - [ ] [Decommission 2020 Conference Zoom Subscription](https://github.com/alaoweb/2020.alaoweb.org/issues/258)
 - [ ] [Establish 2021.alaoweb.org Repository](https://github.com/alaoweb/2020.alaoweb.org/issues/259)
+
+## 2021
+- [ ] [Convert navigation to Bootstrap](https://github.com/alaoweb/2020.alaoweb.org/issues/235)
+- [ ] [People's Choice](https://github.com/alaoweb/2020.alaoweb.org/issues/41)
+- [ ] [Accessibility Improvements](https://github.com/alaoweb/2020.alaoweb.org/issues/15)
