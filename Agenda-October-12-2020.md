@@ -1,9 +1,12 @@
 ## General Updates
 - [Add Presenter Videos to Site](https://github.com/alaoweb/2020.alaoweb.org/issues/254)
   - Ryan Scott
+- [Add Videos to Posters]()
+  - Derek Zoladz
 
 ## Conference Preparations
 - [ ] Check video captions
+- [ ] [Awards Branch?](https://github.com/alaoweb/2020.alaoweb.org/issues/255) 
 
 ## Post-Conference Tasks
 - [ ] [Download Keynote Sessions from Zoom Cloud](https://github.com/alaoweb/2020.alaoweb.org/issues/257)
